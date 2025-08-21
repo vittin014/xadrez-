@@ -1,0 +1,131 @@
+/* Reset básico e fonte */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin: 20px;
+  color: #333;
+}
+
+/* Container geral do jogo */
+#game {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* Tabuleiro */
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 60px);
+  grid-template-rows: repeat(8, 60px);
+  width: 480px;
+  height: 480px;
+  border: 2px solid #333;
+  box-shadow: 2px 2px 12px rgba(0,0,0,0.2);
+  background-color: #eee;
+}
+
+/* Casas do tabuleiro */
+.square {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.light {
+  background-color: #f0d9b5;
+}
+
+.dark {
+  background-color: #b58863;
+}
+
+/* Casa selecionada */
+.selected {
+  outline: 3px solid #4CAF50;
+  outline-offset: -3px;
+}
+
+/* Casas possíveis para mover */
+.possible-move {
+  background-color: #aaf0a4 !important;
+}
+
+/* Informações do lado */
+#info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 480px;
+  width: 180px;
+}
+
+/* Texto da vez do jogador */
+#turn {
+  font-size: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+/* Clocks e capturas */
+#clocks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Relógio */
+.clock {
+  background: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  box-shadow: 1px 1px 6px rgba(0,0,0,0.1);
+  font-size: 24px;
+  text-align: center;
+  user-select: none;
+}
+
+/* Peças capturadas */
+.captured {
+  background: #fff;
+  min-height: 40px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
+  font-size: 18px;
+  color: #555;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+/* Botão reiniciar */
+#resetBtn {
+  margin-top: 30px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+#resetBtn:hover {
+  background-color: #45a049;
+}
